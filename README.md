@@ -1,7 +1,7 @@
 <h1 align="center">Matthew Mokhles</h1>
 
 <p align="center">
-  <b>AI/ML Engineer · Flutter Developer · Teaching Assistant @ AAST</b><br/>
+  <b>AI/ML Engineer · Flutter Developer </b><br/>
   I build computer-vision and multimodal models and ship them to real users through production APIs and mobile apps.
 </p>
 
