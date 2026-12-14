@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://matthew-mokhles-portfolio.lovable.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20site-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/matthew-mokhles-b31779269/"><img src="https://img.shields.io/badge/LinkedIn-Matthew%20Mokhles-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:matthewmokhles@gmail.com"><img src="https://img.shields.io/badge/Email-matthewmokhles%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Location-Egypt-555555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Egypt"/>
@@ -112,5 +113,5 @@ JavaFX quiz management system for educators with dynamic quiz generation and AI-
 ---
 
 <p align="center">
-  💬 Happy to talk about AI/ML engineering, Flutter, or research collaborations. <a href="mailto:matthewmokhles@gmail.com">Get in touch</a>.
+  💬 Happy to talk about AI/ML engineering, Flutter, or research collaborations. <a href="https://matthew-mokhles-portfolio.lovable.app/">See my portfolio</a> or <a href="mailto:matthewmokhles@gmail.com">get in touch</a>.
 </p>
